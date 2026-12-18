@@ -14,7 +14,7 @@ Website: [stiburcio.com](https://www.stiburcio.com)
 ## Coursework
 
 Older student projects, kept as a record and not maintained:
-[ml-classification-evaluation](https://github.com/Breno-st/ml-classification-evaluation),
-[data-mining-patterns](https://github.com/Breno-st/data-mining-patterns),
-[finance-stochastic](https://github.com/Breno-st/finance-stochastic),
-[artificial-intelligence](https://github.com/Breno-st/artificial-intelligence).
+- [ml-classification-evaluation](https://github.com/Breno-st/ml-classification-evaluation),
+- [data-mining-patterns](https://github.com/Breno-st/data-mining-patterns),
+- [finance-stochastic](https://github.com/Breno-st/finance-stochastic),
+- [artificial-intelligence](https://github.com/Breno-st/artificial-intelligence).
