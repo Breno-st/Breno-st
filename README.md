@@ -7,7 +7,9 @@ Website: [stiburcio.com](https://www.stiburcio.com)
 
 ## Case studies
 
-- **[tfl-railway-analysis](https://github.com/Breno-st/tfl-railway-analysis)**: research code from my MSc thesis. A graph model of London's rail network (Neo4j, NetworkX) that studies how the importance of network segments changes by day type and time of day. The work is published in [London's Railway Network](https://www.stiburcio.com/cases/tfl).
+- **London's Railway Network** ([case study](https://www.stiburcio.com/cases/tfl)), in two repositories, split at the gold layer of the warehouse:
+  - **[tfl-pipeline](https://github.com/Breno-st/tfl-pipeline)** (data engineering): collects TfL data from the REST API and the NUMBAT workbooks, lands it as raw files (bronze), cleans it into validated tables (silver), and models it as a star schema in a Microsoft Fabric warehouse (gold) with business views, orchestrated with Fabric notebooks.
+  - **[tfl-railway-analysis](https://github.com/Breno-st/tfl-railway-analysis)** (data science): reads those gold views for the network analysis: backbones, communities, similarity, cross-layer, corridor and disruption indicators, and the data behind the visualisations. It starts from my MSc thesis code (a graph model in Neo4j and NetworkX) and follows the method through to the current implementation.
 
 - **[ds_utils](https://github.com/Breno-st/ds_utils)**: a small Python library of numerical analysis, learning algorithms and tuning tools that I wrote and reuse in my own projects.
 
