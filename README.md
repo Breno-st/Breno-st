@@ -1,5 +1,3 @@
-# Breno Soares Tiburcio
-
 I build data pipelines and analytical models, and I like work where the method has to be
 explained as well as run.
 
