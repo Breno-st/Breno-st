@@ -16,7 +16,7 @@ Website: [stiburcio.com](https://www.stiburcio.com)
 ### Libraries and tools
 
 - **[ds_utils](https://github.com/Breno-st/ds_utils)**: a small Python library of numerical analysis, learning algorithms and tuning tools that I wrote and reuse in my own projects.
-- **[neat-it](https://github.com/Breno-st/neat-it)**: a personal project kept alongside the others.
+- **[neat-it](https://github.com/Breno-st/neat-it)**: a small shell script that renames photos and videos to a standard date-based name.
 
 ## MSc in Data Science Coursework
 
